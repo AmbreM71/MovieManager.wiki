@@ -1,0 +1,1 @@
+When building a release, "DEV" compilation function must not be defined
