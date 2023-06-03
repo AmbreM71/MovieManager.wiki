@@ -1,4 +1,4 @@
 ## Welcome to the MovieManager wiki!
 
 ### For Developers
-* [Coding Style](placeholder)
+* [Coding Style](https://github.com/AmbreM71/MovieManager/wiki/coding-style)
